@@ -1,0 +1,44 @@
+[
+  {
+    "inputs": [],
+    "name": "getBalance",
+    "outputs": [{"internalType": "euint32", "name": "", "type": "euint32"}],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [{"internalType": "euint32", "name": "encryptedAmount", "type": "euint32"}],
+    "name": "deposit",
+    "outputs": [{"internalType": "uint256", "name": "txId", "type": "uint256"}],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {"internalType": "address", "name": "to", "type": "address"},
+      {"internalType": "euint32", "name": "encryptedAmount", "type": "euint32"}
+    ],
+    "name": "send",
+    "outputs": [{"internalType": "uint256", "name": "txId", "type": "uint256"}],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "makeBalanceDecryptable",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {"internalType": "uint32", "name": "decryptedAmount", "type": "uint32"},
+      {"internalType": "bytes", "name": "signature", "type": "bytes"}
+    ],
+    "name": "verifyBalance",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+]
+
